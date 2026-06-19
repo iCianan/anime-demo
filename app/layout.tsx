@@ -13,7 +13,7 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'AniVault — Track, Brag & Discover Anime',
+  title: 'I Love Anime — Track, Brag & Discover Anime',
   description: 'The social anime tracker where you brag about what you\'re watching, follow friends, and discover your next obsession.',
   generator: 'v0.app',
 }

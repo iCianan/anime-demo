@@ -27,7 +27,7 @@ export function Navbar() {
               <Flame className="w-4 h-4 text-primary-foreground" />
             </div>
             <span className="font-display font-bold text-lg tracking-tight text-foreground">
-              Ani<span className="text-primary">Vault</span>
+              I Love <span className="text-primary">Anime</span>
             </span>
           </Link>
 
